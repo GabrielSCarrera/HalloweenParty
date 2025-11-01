@@ -1,0 +1,539 @@
+@use "sass:color";
+
+// Variáveis
+$color-dark: #120914;
+$color-dark-alt: #1e1322;
+$color-purple: #9a40ae;
+$color-orange: #ff6a00;
+$color-green: #15ff00;
+$color-text-light: #f5f5f5;
+$color-text-faded: #b3b3b3;
+
+// Fontes
+$font-header: "Creepster", cursive; // Para títulos principais
+$font-body: "Montserrat", sans-serif; // Para o resto do texto
+
+// Configurações de breakpoints
+$breakpoint-mobile: 768px;
+
+// Mixin para centralizar conteúdo
+@mixin center-content {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+// Estilos Globais
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: $font-body;
+  background-color: $color-dark;
+  color: $color-text-light;
+  line-height: 1.6;
+}
+
+.container {
+  width: 90%;
+  max-width: 1200px; // Largura máxima do desktop
+  margin: 0 auto;
+  padding: 20px 0;
+
+  @media (max-width: $breakpoint-mobile) {
+    width: 95%;
+    padding: 10px 0;
+  }
+}
+
+a {
+  text-decoration: none;
+  color: $color-orange;
+}
+
+.section-title {
+  font-family: $font-header;
+  font-size: 3rem;
+  color: $color-green;
+  text-align: center;
+  text-transform: uppercase;
+  padding-top: 40px;
+  padding-bottom: 10px;
+
+  @media (max-width: $breakpoint-mobile) {
+    font-size: 2.5rem;
+    padding-top: 20px;
+  }
+}
+
+.section-subtitle {
+  text-align: center;
+  color: $color-text-faded;
+  margin-bottom: 30px;
+}
+
+// --- Componentes ---
+
+// Botões
+.btn {
+  display: inline-block;
+  padding: 12px 25px;
+  border-radius: 5px;
+  text-transform: uppercase;
+  font-weight: 700;
+  transition: background-color 0.3s, color 0.3s;
+  text-align: center;
+
+  &-primary {
+    background-color: $color-orange;
+  }
+  color: $color-dark;
+  border: 2px solid $color-orange;
+
+  &:hover {
+    background-color: color.adjust($color-orange, $lightness: -10%);
+  }
+
+  &-secondary {
+    background-color: transparent;
+    color: $color-orange;
+    border: 2px solid $color-orange;
+
+    &:hover {
+      background-color: $color-orange;
+      color: $color-dark;
+    }
+  }
+
+  &-ghost {
+    background-color: transparent;
+    color: $color-orange;
+    border: 1px solid $color-orange;
+    padding: 8px 15px;
+    font-size: 0.9rem;
+
+    &:hover {
+      background-color: $color-orange;
+      color: $color-dark;
+    }
+  }
+
+  &-full-width {
+    width: 100%;
+    margin-top: 15px;
+  }
+}
+
+// --- 1. HEADER / SEÇÃO PRINCIPAL ---
+.hero-section {
+  background: linear-gradient(rgba($color-dark, 0.6), rgba($color-dark, 0.8)),
+    url("https://static.vecteezy.com/ti/vetor-gratis/p1/1418311-halloween-assustador-roxo-fundo-vetor.jpg")
+      no-repeat center center/cover;
+  height: 100vh;
+  @include center-content();
+  flex-direction: column;
+  text-align: center;
+  padding-bottom: 100px; // Espaço para não cobrir o rodapé da tela
+
+  // .logo {
+  //   position: absolute;
+  //   top: 20px;
+  //   left: 50%;
+  //   transform: translateX(-50%);
+  //   color: rgba($color-text-light, 0.2);
+  //   font-size: 1.2rem;
+  //   font-weight: 400;
+
+  //   .logo-wizard {
+  //     height: 100px;
+  //     padding-bottom: 30px;
+  //   }
+
+  //   @media (max-width: $breakpoint-mobile) {
+  //     display: none; // Esconder logo "Desktop" no móvel
+  //   }
+  // }
+
+  .logo-wizard-container {
+    background-color: white; // Fundo branco
+    border-radius: 15px; // Bordas arredondadas
+    padding: 10px; // Espaçamento interno para a imagem não colar nas bordas
+    display: inline-block; // Para que o fundo e a borda se ajustem ao tamanho do conteúdo
+    margin-bottom: 30px; // Mantém o espaçamento que você já tinha
+
+    .logo-wizard {
+      // A imagem dentro do contêiner
+      height: 70px; // Altura da imagem
+      display: block; // Remove espaço extra abaixo da imagem
+    }
+
+    // @media (max-width: $breakpoint-mobile) {
+    //   display: none; // Esconder logo "Desktop" no móvel
+    // }
+  }
+
+  .hero-content {
+    padding-top: 80px;
+    text-align: center;
+  }
+
+  .title-main {
+    font-family: $font-header;
+    font-size: 8rem;
+    color: $color-green; //$color-purple;
+    text-shadow: 4px 4px 0 $color-dark-alt;
+    line-height: 0.8;
+
+    @media (max-width: $breakpoint-mobile) {
+      font-size: 5rem;
+    }
+  }
+
+  .subtitle-main {
+    font-family: $font-header;
+    font-size: 4rem;
+    color: $color-green;
+    margin-bottom: 30px;
+
+    @media (max-width: $breakpoint-mobile) {
+      font-size: 2rem;
+      margin-bottom: 20px;
+    }
+  }
+
+  .description {
+    font-size: 1.2rem;
+    margin-bottom: 40px;
+    color: $color-text-faded;
+  }
+
+  .hero-actions {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+
+    @media (max-width: $breakpoint-mobile) {
+      flex-direction: column;
+      gap: 15px;
+
+      .btn {
+        padding: 15px 25px;
+      }
+    }
+  }
+}
+
+// --- 2. DETALHES DO EVENTO ---
+.event-details-section {
+  background-color: $color-dark-alt;
+  padding: 50px 0;
+
+  .details-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    text-align: center;
+
+    @media (max-width: $breakpoint-mobile) {
+      grid-template-columns: repeat(2, 1fr); // 2 colunas no móvel
+      gap: 15px;
+    }
+  }
+
+  .detail-card {
+    background-color: $color-dark;
+    padding: 30px 15px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+
+    .icon {
+      font-size: 2.5rem;
+      margin-bottom: 10px;
+      display: block;
+    }
+    .label {
+      font-weight: 700;
+      color: $color-purple;
+      text-transform: uppercase;
+      font-size: 0.8rem;
+    }
+    .value {
+      font-size: 1.2rem;
+      font-weight: 600;
+      margin: 5px 0;
+      color: $color-text-light;
+    }
+    .info {
+      font-size: 0.9rem;
+      color: $color-text-faded;
+    }
+  }
+}
+
+// --- 3. INSPIRAÇÕES DE FANTASIAS ---
+.inspirations-section {
+  background-color: $color-dark;
+  padding: 50px 0 80px 0;
+
+  .section-title {
+    color: $color-green;
+  }
+
+  .inspirations-grid {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 15px;
+    margin-bottom: 40px;
+
+    @media (max-width: $breakpoint-mobile) {
+      grid-template-columns: repeat(3, 1fr); // 3 colunas no mobile
+      gap: 10px;
+    }
+  }
+
+  .inspiration-card {
+    background-color: $color-dark-alt;
+    padding: 20px 10px;
+    border-radius: 8px;
+    text-align: center;
+    transition: transform 0.2s;
+
+    &:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 5px 10px rgba($color-purple, 0.5);
+    }
+
+    .icon {
+      font-size: 2.5rem;
+      display: block;
+      margin-bottom: 5px;
+    }
+
+    .label {
+      font-weight: 600;
+      color: $color-orange;
+      font-size: 0.9rem;
+    }
+
+    .info {
+      font-size: 0.75rem;
+      color: $color-text-faded;
+    }
+  }
+
+  .contest-box {
+    background-color: $color-dark-alt;
+    border: 2px solid $color-purple;
+    padding: 30px;
+    text-align: center;
+    border-radius: 10px;
+    max-width: 600px;
+    margin: 0 auto;
+
+    .contest-title {
+      font-family: $font-header;
+      font-size: 1.8rem;
+      color: $color-orange;
+      margin-bottom: 10px;
+    }
+
+    .contest-description {
+      color: $color-text-faded;
+      margin-bottom: 20px;
+    }
+  }
+}
+
+// --- 4. CONFIRME SUA PRESENÇA ---
+.rsvp-section {
+  background-color: $color-dark-alt;
+  padding: 50px 0 100px 0;
+  text-align: center;
+
+  .rsvp-form {
+    max-width: 500px;
+    margin: 0 auto;
+    padding: 30px;
+    background-color: $color-dark;
+    border-radius: 10px;
+    text-align: left;
+  }
+
+  .form-group {
+    margin-bottom: 20px;
+
+    label {
+      display: block;
+      margin-bottom: 5px;
+      font-weight: 600;
+      color: $color-text-light;
+      font-size: 0.9rem;
+    }
+
+    input[type="text"],
+    input[type="email"],
+    input[type="number"],
+    select,
+    textarea {
+      width: 100%;
+      padding: 10px;
+      background-color: $color-dark-alt;
+      border: 1px solid rgba($color-text-faded, 0.3);
+      color: $color-text-light;
+      border-radius: 5px;
+      font-family: $font-body;
+      font-size: 1rem;
+
+      &::placeholder {
+        color: $color-text-faded;
+      }
+
+      &:focus {
+        border-color: $color-orange;
+        outline: none;
+      }
+    }
+
+    select {
+      appearance: none; // Remover estilo padrão
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%23ff6a00'%3E%3Cpath d='M7 10l5 5 5-5z'/%3E%3C/svg%3E");
+      background-repeat: no-repeat;
+      background-position: right 10px center;
+      padding-right: 30px; // Espaço para o ícone
+    }
+  }
+  .contact-section {
+    margin-top: 70px;
+    padding-top: 90px;
+    border-top: 1px solid rgba($color-text-faded, 0.1);
+
+    .contact-label {
+      font-size: 1.2rem;
+      font-weight: 600;
+      color: $color-orange;
+      margin-bottom: 20px;
+    }
+
+    .social-links {
+      @include center-content();
+      gap: 20px;
+
+      @media (max-width: $breakpoint-mobile) {
+        gap: 15px; // Ajuste no espaçamento para mobile
+      }
+    }
+
+    .social-icon {
+      @include center-content();
+      width: 60px; // Aumentar um pouco o tamanho para os ícones
+      height: 60px; // Aumentar um pouco o tamanho para os ícones
+      background-color: $color-dark; // Cor de fundo do círculo
+      border-radius: 50%;
+      transition: transform 0.2s, box-shadow 0.2s; // Transição para o efeito de hover
+      border: 2px solid transparent; // Borda transparente inicial
+
+      img {
+        width: 90%; // Preencher quase todo o círculo
+        height: 90%;
+        object-fit: contain; // Manter a proporção da imagem
+        transition: transform 0.2s;
+      }
+
+      // Cores dos anéis e hover baseados na imagem que você enviou
+      &:nth-child(1) {
+        // Email
+        border-color: #9a40ae; // Roxo
+        &:hover {
+          box-shadow: 0 0 0 2px #9a40ae, 0 0 15px rgba(#9a40ae, 0.6); // Anel roxo no hover
+          transform: scale(1.1);
+        }
+      }
+      &:nth-child(2) {
+        // Instagram (camera)
+        border-color: #e1306c; // Vermelho/Rosa
+        &:hover {
+          box-shadow: 0 0 0 2px #e1306c, 0 0 15px rgba(#e1306c, 0.6); // Anel vermelho no hover
+          transform: scale(1.1);
+        }
+      }
+      &:nth-child(3) {
+        // Facebook (livro)
+        border-color: #1877f2; // Azul
+        &:hover {
+          box-shadow: 0 0 0 2px #1877f2, 0 0 15px rgba(#1877f2, 0.6); // Anel azul no hover
+          transform: scale(1.1);
+        }
+      }
+      &:nth-child(4) {
+        // WhatsApp (balão de fala)
+        border-color: #25d366; // Verde
+        &:hover {
+          box-shadow: 0 0 0 2px #25d366, 0 0 15px rgba(#25d366, 0.6); // Anel verde no hover
+          transform: scale(1.1);
+        }
+      }
+    }
+  }
+}
+
+// --- 5. FOOTER ---
+footer {
+  background-color: $color-dark;
+  text-align: center;
+  padding: 20px 0;
+  font-size: 0.8rem;
+  color: $color-text-faded;
+  border-top: 1px solid rgba($color-purple, 0.3);
+}
+
+// Estilos específicos para a segunda imagem (mobile)
+@media (max-width: $breakpoint-mobile) {
+  .hero-section {
+    background-image: linear-gradient(
+        rgba($color-dark, 0.7),
+        rgba($color-dark, 0.9)
+      ),
+      url("https://static.vecteezy.com/ti/vetor-gratis/p1/1418311-halloween-assustador-roxo-fundo-vetor.jpg")
+        no-repeat center top/cover;
+    min-height: 80vh; // Ajustar a altura no móvel
+
+    .hero-content {
+      padding-top: 150px;
+    }
+
+    .title-main {
+      font-size: 4rem;
+    }
+
+    .subtitle-main {
+      font-size: 1.5rem;
+    }
+
+    .logo-wizard-container {
+      margin-top: 0;
+      margin-bottom: 15px; // Reduz a margem inferior para economizar espaço
+      padding: 5px;
+      border-radius: 10px;
+
+      .logo-wizard {
+        height: 50px; // Altura menor para mobile
+      }
+    }
+  }
+}
+
+.countdown-timer {
+  font-family: $font-header;
+  font-size: 2rem;
+  color: $color-orange;
+  margin-bottom: 25px;
+  text-shadow: 2px 2px 0 $color-dark;
+
+  @media (max-width: $breakpoint-mobile) {
+    font-size: 1.5rem;
+    margin-bottom: 20px;
+  }
+}

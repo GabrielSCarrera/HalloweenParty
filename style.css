@@ -1,0 +1,451 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Montserrat", sans-serif;
+  background-color: #120914;
+  color: #f5f5f5;
+  line-height: 1.6;
+}
+
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px 0;
+}
+@media (max-width: 768px) {
+  .container {
+    width: 95%;
+    padding: 10px 0;
+  }
+}
+
+a {
+  text-decoration: none;
+  color: #ff6a00;
+}
+
+.section-title {
+  font-family: "Creepster", cursive;
+  font-size: 3rem;
+  color: #15ff00;
+  text-align: center;
+  text-transform: uppercase;
+  padding-top: 40px;
+  padding-bottom: 10px;
+}
+@media (max-width: 768px) {
+  .section-title {
+    font-size: 2.5rem;
+    padding-top: 20px;
+  }
+}
+
+.section-subtitle {
+  text-align: center;
+  color: #b3b3b3;
+  margin-bottom: 30px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 12px 25px;
+  border-radius: 5px;
+  text-transform: uppercase;
+  font-weight: 700;
+  transition: background-color 0.3s, color 0.3s;
+  text-align: center;
+  color: #120914;
+  border: 2px solid #ff6a00;
+}
+.btn-primary {
+  background-color: #ff6a00;
+}
+.btn:hover {
+  background-color: rgb(204, 84.8, 0);
+}
+.btn-secondary {
+  background-color: transparent;
+  color: #ff6a00;
+  border: 2px solid #ff6a00;
+}
+.btn-secondary:hover {
+  background-color: #ff6a00;
+  color: #120914;
+}
+.btn-ghost {
+  background-color: transparent;
+  color: #ff6a00;
+  border: 1px solid #ff6a00;
+  padding: 8px 15px;
+  font-size: 0.9rem;
+}
+.btn-ghost:hover {
+  background-color: #ff6a00;
+  color: #120914;
+}
+.btn-full-width {
+  width: 100%;
+  margin-top: 15px;
+}
+
+.hero-section {
+  background: linear-gradient(rgba(18, 9, 20, 0.6), rgba(18, 9, 20, 0.8)), url("https://static.vecteezy.com/ti/vetor-gratis/p1/1418311-halloween-assustador-roxo-fundo-vetor.jpg") no-repeat center center/cover;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  text-align: center;
+  padding-bottom: 100px;
+}
+.hero-section .logo-wizard-container {
+  background-color: white;
+  border-radius: 15px;
+  padding: 10px;
+  display: inline-block;
+  margin-bottom: 30px;
+}
+.hero-section .logo-wizard-container .logo-wizard {
+  height: 70px;
+  display: block;
+}
+.hero-section .hero-content {
+  padding-top: 80px;
+  text-align: center;
+}
+.hero-section .title-main {
+  font-family: "Creepster", cursive;
+  font-size: 8rem;
+  color: #15ff00;
+  text-shadow: 4px 4px 0 #1e1322;
+  line-height: 0.8;
+}
+@media (max-width: 768px) {
+  .hero-section .title-main {
+    font-size: 5rem;
+  }
+}
+.hero-section .subtitle-main {
+  font-family: "Creepster", cursive;
+  font-size: 4rem;
+  color: #15ff00;
+  margin-bottom: 30px;
+}
+@media (max-width: 768px) {
+  .hero-section .subtitle-main {
+    font-size: 2rem;
+    margin-bottom: 20px;
+  }
+}
+.hero-section .description {
+  font-size: 1.2rem;
+  margin-bottom: 40px;
+  color: #b3b3b3;
+}
+.hero-section .hero-actions {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+}
+@media (max-width: 768px) {
+  .hero-section .hero-actions {
+    flex-direction: column;
+    gap: 15px;
+  }
+  .hero-section .hero-actions .btn {
+    padding: 15px 25px;
+  }
+}
+
+.event-details-section {
+  background-color: #1e1322;
+  padding: 50px 0;
+}
+.event-details-section .details-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  text-align: center;
+}
+@media (max-width: 768px) {
+  .event-details-section .details-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+  }
+}
+.event-details-section .detail-card {
+  background-color: #120914;
+  padding: 30px 15px;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+}
+.event-details-section .detail-card .icon {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+  display: block;
+}
+.event-details-section .detail-card .label {
+  font-weight: 700;
+  color: #9a40ae;
+  text-transform: uppercase;
+  font-size: 0.8rem;
+}
+.event-details-section .detail-card .value {
+  font-size: 1.2rem;
+  font-weight: 600;
+  margin: 5px 0;
+  color: #f5f5f5;
+}
+.event-details-section .detail-card .info {
+  font-size: 0.9rem;
+  color: #b3b3b3;
+}
+
+.inspirations-section {
+  background-color: #120914;
+  padding: 50px 0 80px 0;
+}
+.inspirations-section .section-title {
+  color: #15ff00;
+}
+.inspirations-section .inspirations-grid {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 15px;
+  margin-bottom: 40px;
+}
+@media (max-width: 768px) {
+  .inspirations-section .inspirations-grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+  }
+}
+.inspirations-section .inspiration-card {
+  background-color: #1e1322;
+  padding: 20px 10px;
+  border-radius: 8px;
+  text-align: center;
+  transition: transform 0.2s;
+}
+.inspirations-section .inspiration-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 5px 10px rgba(154, 64, 174, 0.5);
+}
+.inspirations-section .inspiration-card .icon {
+  font-size: 2.5rem;
+  display: block;
+  margin-bottom: 5px;
+}
+.inspirations-section .inspiration-card .label {
+  font-weight: 600;
+  color: #ff6a00;
+  font-size: 0.9rem;
+}
+.inspirations-section .inspiration-card .info {
+  font-size: 0.75rem;
+  color: #b3b3b3;
+}
+.inspirations-section .contest-box {
+  background-color: #1e1322;
+  border: 2px solid #9a40ae;
+  padding: 30px;
+  text-align: center;
+  border-radius: 10px;
+  max-width: 600px;
+  margin: 0 auto;
+}
+.inspirations-section .contest-box .contest-title {
+  font-family: "Creepster", cursive;
+  font-size: 1.8rem;
+  color: #ff6a00;
+  margin-bottom: 10px;
+}
+.inspirations-section .contest-box .contest-description {
+  color: #b3b3b3;
+  margin-bottom: 20px;
+}
+
+.rsvp-section {
+  background-color: #1e1322;
+  padding: 50px 0 100px 0;
+  text-align: center;
+}
+.rsvp-section .rsvp-form {
+  max-width: 500px;
+  margin: 0 auto;
+  padding: 30px;
+  background-color: #120914;
+  border-radius: 10px;
+  text-align: left;
+}
+.rsvp-section .form-group {
+  margin-bottom: 20px;
+}
+.rsvp-section .form-group label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: 600;
+  color: #f5f5f5;
+  font-size: 0.9rem;
+}
+.rsvp-section .form-group input[type=text],
+.rsvp-section .form-group input[type=email],
+.rsvp-section .form-group input[type=number],
+.rsvp-section .form-group select,
+.rsvp-section .form-group textarea {
+  width: 100%;
+  padding: 10px;
+  background-color: #1e1322;
+  border: 1px solid rgba(179, 179, 179, 0.3);
+  color: #f5f5f5;
+  border-radius: 5px;
+  font-family: "Montserrat", sans-serif;
+  font-size: 1rem;
+}
+.rsvp-section .form-group input[type=text]::-moz-placeholder, .rsvp-section .form-group input[type=email]::-moz-placeholder, .rsvp-section .form-group input[type=number]::-moz-placeholder, .rsvp-section .form-group select::-moz-placeholder, .rsvp-section .form-group textarea::-moz-placeholder {
+  color: #b3b3b3;
+}
+.rsvp-section .form-group input[type=text]::placeholder,
+.rsvp-section .form-group input[type=email]::placeholder,
+.rsvp-section .form-group input[type=number]::placeholder,
+.rsvp-section .form-group select::placeholder,
+.rsvp-section .form-group textarea::placeholder {
+  color: #b3b3b3;
+}
+.rsvp-section .form-group input[type=text]:focus,
+.rsvp-section .form-group input[type=email]:focus,
+.rsvp-section .form-group input[type=number]:focus,
+.rsvp-section .form-group select:focus,
+.rsvp-section .form-group textarea:focus {
+  border-color: #ff6a00;
+  outline: none;
+}
+.rsvp-section .form-group select {
+  -webkit-appearance: none;
+     -moz-appearance: none;
+          appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%23ff6a00'%3E%3Cpath d='M7 10l5 5 5-5z'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 10px center;
+  padding-right: 30px;
+}
+.rsvp-section .contact-section {
+  margin-top: 70px;
+  padding-top: 90px;
+  border-top: 1px solid rgba(179, 179, 179, 0.1);
+}
+.rsvp-section .contact-section .contact-label {
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: #ff6a00;
+  margin-bottom: 20px;
+}
+.rsvp-section .contact-section .social-links {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+}
+@media (max-width: 768px) {
+  .rsvp-section .contact-section .social-links {
+    gap: 15px;
+  }
+}
+.rsvp-section .contact-section .social-icon {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 60px;
+  height: 60px;
+  background-color: #120914;
+  border-radius: 50%;
+  transition: transform 0.2s, box-shadow 0.2s;
+  border: 2px solid transparent;
+}
+.rsvp-section .contact-section .social-icon img {
+  width: 90%;
+  height: 90%;
+  -o-object-fit: contain;
+     object-fit: contain;
+  transition: transform 0.2s;
+}
+.rsvp-section .contact-section .social-icon:nth-child(1) {
+  border-color: #9a40ae;
+}
+.rsvp-section .contact-section .social-icon:nth-child(1):hover {
+  box-shadow: 0 0 0 2px #9a40ae, 0 0 15px rgba(154, 64, 174, 0.6);
+  transform: scale(1.1);
+}
+.rsvp-section .contact-section .social-icon:nth-child(2) {
+  border-color: #e1306c;
+}
+.rsvp-section .contact-section .social-icon:nth-child(2):hover {
+  box-shadow: 0 0 0 2px #e1306c, 0 0 15px rgba(225, 48, 108, 0.6);
+  transform: scale(1.1);
+}
+.rsvp-section .contact-section .social-icon:nth-child(3) {
+  border-color: #1877f2;
+}
+.rsvp-section .contact-section .social-icon:nth-child(3):hover {
+  box-shadow: 0 0 0 2px #1877f2, 0 0 15px rgba(24, 119, 242, 0.6);
+  transform: scale(1.1);
+}
+.rsvp-section .contact-section .social-icon:nth-child(4) {
+  border-color: #25d366;
+}
+.rsvp-section .contact-section .social-icon:nth-child(4):hover {
+  box-shadow: 0 0 0 2px #25d366, 0 0 15px rgba(37, 211, 102, 0.6);
+  transform: scale(1.1);
+}
+
+footer {
+  background-color: #120914;
+  text-align: center;
+  padding: 20px 0;
+  font-size: 0.8rem;
+  color: #b3b3b3;
+  border-top: 1px solid rgba(154, 64, 174, 0.3);
+}
+
+@media (max-width: 768px) {
+  .hero-section {
+    background-image: linear-gradient(rgba(18, 9, 20, 0.7), rgba(18, 9, 20, 0.9)), url("https://static.vecteezy.com/ti/vetor-gratis/p1/1418311-halloween-assustador-roxo-fundo-vetor.jpg") no-repeat center top/cover;
+    min-height: 80vh;
+  }
+  .hero-section .hero-content {
+    padding-top: 150px;
+  }
+  .hero-section .title-main {
+    font-size: 4rem;
+  }
+  .hero-section .subtitle-main {
+    font-size: 1.5rem;
+  }
+  .hero-section .logo-wizard-container {
+    margin-top: 0;
+    margin-bottom: 15px;
+    padding: 5px;
+    border-radius: 10px;
+  }
+  .hero-section .logo-wizard-container .logo-wizard {
+    height: 50px;
+  }
+}
+.countdown-timer {
+  font-family: "Creepster", cursive;
+  font-size: 2rem;
+  color: #ff6a00;
+  margin-bottom: 25px;
+  text-shadow: 2px 2px 0 #120914;
+}
+@media (max-width: 768px) {
+  .countdown-timer {
+    font-size: 1.5rem;
+    margin-bottom: 20px;
+  }
+}/*# sourceMappingURL=style.css.map */

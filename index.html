@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>🎃 Halloween Party 2026</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Creepster&family=Montserrat:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header class="hero-section">
+      <div class="container">
+        <div class="hero-content">
+          <div class="logo-wizard-container">
+            <img
+              class="logo-wizard"
+              src="https://upload.wikimedia.org/wikipedia/commons/3/3e/Wizard_by_Pearson.png"
+              alt="Wizard"
+            />
+          </div>
+          <!-- <p class="logo">Desktop</p> -->
+          <div id="countdown" class="countdown-timer"></div>
+          <h2 class="title-main">Wizard's Halloween</h2>
+          <p class="subtitle-main">Party 2026</p>
+          <p class="description">
+            Prepare-se para a noite mais assombrada do ano!
+          </p>
+          <div class="hero-actions">
+            <a href="#confirm-presence" class="btn btn-primary"
+              >👻 Confirmar Presença</a
+            >
+            <a href="#event-details" class="btn btn-secondary"
+              >🕸️ Ver Detalhes</a
+            >
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <section id="event-details" class="event-details-section">
+      <div class="container">
+        <h3 class="section-title">Detalhes do Evento</h3>
+        <div class="details-grid">
+          <div class="detail-card">
+            <span class="icon">📅</span>
+            <p class="label">Data</p>
+            <p class="value">30 de Outubro</p>
+            <p class="info">Sexta-feira</p>
+          </div>
+          <div class="detail-card">
+            <span class="icon">⏰</span>
+            <p class="label">Horário</p>
+            <p class="value">19:00 - 22:00</p>
+            <p class="info">3 horas de terror</p>
+          </div>
+          <div class="detail-card">
+            <span class="icon">📍</span>
+            <p class="label">Local</p>
+            <p class="value">Wizard Araçatuba</p>
+            <p class="info">R. José Bonifácio, 344 - Centro</p>
+          </div>
+          <div class="detail-card">
+            <span class="icon">🎭</span>
+            <p class="label">Traje</p>
+            <p class="value">Melhor Fantasia</p>
+            <p class="info">Obrigatório</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="inspirations-section">
+      <div class="container">
+        <h3 class="section-title">Inspirações de Fantasias</h3>
+        <p class="section-subtitle">
+          Solte sua criatividade e venha caracterizado! Aqui estão algumas
+          ideias para você arrasar na festa.
+        </p>
+
+        <div class="inspirations-grid">
+          <div class="inspiration-card">
+            <span class="icon">🧛</span>
+            <p class="label">Vampiro</p>
+            <p class="info">Clássico</p>
+          </div>
+          <div class="inspiration-card">
+            <span class="icon">🧟</span>
+            <p class="label">Zumbi</p>
+            <p class="info">Faminto</p>
+          </div>
+          <div class="inspiration-card">
+            <span class="icon">👻</span>
+            <p class="label">Fantasma</p>
+            <p class="info">Assustador</p>
+          </div>
+          <div class="inspiration-card">
+            <span class="icon">🧙</span>
+            <p class="label">Bruxa</p>
+            <p class="info">Malvada</p>
+          </div>
+          <div class="inspiration-card">
+            <span class="icon">💀</span>
+            <p class="label">Caveira</p>
+            <p class="info">Mexicana</p>
+          </div>
+          <div class="inspiration-card">
+            <span class="icon">🔪</span>
+            <p class="label">Lobisomem</p>
+            <p class="info">Selvagem</p>
+          </div>
+        </div>
+
+        <div class="contest-box">
+          <p class="contest-title">🏆 Concurso de Fantasias!</p>
+          <p class="contest-description">
+            Melhor fantasia ganha um prêmio especial! Prepare-se para competir.
+          </p>
+          <a href="#" class="btn btn-ghost">💡 Regulamento do Concurso</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="confirm-presence" class="rsvp-section">
+      <div class="container">
+        <h3 class="section-title">Confirme Sua Presença</h3>
+        <p class="section-subtitle">
+          Não perca a festa mais assustadora do ano! Confirme sua presença.
+        </p>
+
+        <form class="rsvp-form">
+          <div class="form-group">
+            <label for="name">Seu Nome Completo *</label>
+            <input
+              type="text"
+              id="name"
+              name="name"
+              placeholder="Seu nome assustador..."
+              required
+            />
+          </div>
+          <div class="form-group">
+            <label for="email">Seu Email *</label>
+            <input
+              type="email"
+              id="email"
+              name="email"
+              placeholder="Seu email para contato..."
+              required
+            />
+          </div>
+          <div class="form-group">
+            <label for="companions">Número de Convidados (Além de você)</label>
+            <input
+              type="number"
+              id="companions"
+              name="companions"
+              min="0"
+              max="10"
+              value="0"
+            />
+          </div>
+          <div class="form-group">
+            <label for="costume">Qual será sua Fantasia?</label>
+            <select id="costume" name="costume">
+              <option value="">Selecione, bruxa, zumbi...</option>
+              <option value="Vampiro">Vampiro</option>
+              <option value="Zumbi">Zumbi</option>
+              <option value="Fantasma">Fantasma</option>
+              <option value="Outra">Outra (Descreva abaixo)</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="message">Mensagem (opcional)</label>
+            <textarea
+              id="message"
+              name="message"
+              rows="3"
+              placeholder="Algo mais a adicionar?"
+            ></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-full-width">
+            Enviar Confirmação
+          </button>
+        </form>
+
+        <div class="contact-section">
+          <p class="contact-label">Tem Dúvidas? Fale Conosco!</p>
+          <div class="social-links">
+            <a
+              href="mailto:contato@festa.com"
+              target="_blank"
+              class="social-icon"
+              aria-label="E-mail de Contato"
+            >
+              <img
+                src="https://cdn-icons-png.flaticon.com/512/552/552486.png"
+                alt="Email"
+              />
+            </a>
+            <a
+              href="https://instagram.com/seuevento"
+              target="_blank"
+              class="social-icon"
+              aria-label="Instagram"
+            >
+              <img
+                src="https://cdn-icons-png.flaticon.com/512/3955/3955024.png"
+                alt="Instagram"
+              />
+            </a>
+            <a
+              href="https://facebook.com/seuevento"
+              target="_blank"
+              class="social-icon"
+              aria-label="Facebook"
+            >
+              <img
+                src="https://cdn-icons-png.flaticon.com/512/3955/3955011.png"
+                alt="Facebook"
+              />
+            </a>
+            <a
+              href="https://wa.me/5511999999999"
+              target="_blank"
+              class="social-icon"
+              aria-label="WhatsApp"
+            >
+              <img
+                src="https://cdn-icons-png.flaticon.com/512/3670/3670051.png"
+                alt="WhatsApp"
+              />
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <p>
+        💀 Halloween Party 2026 - Prepare-se para o terror! 🎃 | Desenvolvido
+        para fins de estudo por Gabriel Carrera.
+      </p>
+    </footer>
+    <script src="./script.js"></script>
+  </body>
+</html>
